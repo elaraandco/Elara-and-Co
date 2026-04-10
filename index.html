@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elara & Co. | Elevating Brands, Defining Futures</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --gold: #c5a059;
+            --champagne: #fcfaf5;
+            --pearl: #ffffff;
+            --charcoal: #2d2d2d;
+            --shadow: rgba(0, 0, 0, 0.05);
+            --red: #e74c3c;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--champagne);
+            color: var(--charcoal);
+            line-height: 1.6;
+        }
+
+        .discount-banner {
+            background: var(--gold);
+            color: white;
+            text-align: center;
+            padding: 12px;
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 0.8rem;
+            letter-spacing: 1.5px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav {
+            padding: 20px 8%;
+            background: rgba(255, 255, 255, 0.95);
+            display: flex;
+            justify-content: center;
+            border-bottom: 1px solid #eee;
+        }
+
+        .logo { font-family: 'Playfair Display', serif; font-size: 2rem; font-weight: 700; color: var(--charcoal); text-decoration: none; }
+
+        .hero { padding: 100px 10% 80px; text-align: center; background: white; }
+        .hero h1 { font-family: 'Playfair Display', serif; font-size: 3.5rem; margin-bottom: 10px; }
+        .tagline { color: var(--gold); font-weight: 600; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 15px; }
+        .hero-sub { max-width: 700px; margin: 0 auto; color: #666; font-size: 1.1rem; margin-bottom: 40px; }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            padding: 40px 8%;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .card {
+            background: white;
+            padding: 40px 20px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 10px 30px var(--shadow);
+            border: 1px solid #f0f0f0;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .discount-tag {
+            background: var(--red);
+            color: white;
+            font-size: 0.75rem;
+            font-weight: 700;
+            padding: 5px 15px;
+            border-radius: 5px;
+            align-self: center;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+        }
+
+        .old { text-decoration: line-through; color: #aaa; font-size: 0.9rem; }
+        .price { font-size: 2rem; color: var(--gold); font-weight: 700; margin: 10px 0; }
+        
+        .btn { 
+            background: var(--charcoal); 
+            color: white; 
+            padding: 12px 25px; 
+            text-decoration: none; 
+            border-radius: 5px; 
+            font-weight: 600; 
+            margin-top: 15px; 
+            cursor: pointer; 
+            border: none; 
+            width: 100%;
+            font-family: inherit;
+        }
+
+        .details-dropdown {
+            margin-top: 20px;
+            text-align: left;
+            border-top: 1px solid #eee;
+            padding-top: 15px;
+        }
+
+        .details-toggle {
+            cursor: pointer;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--gold);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .details-content {
+            display: none;
+            font-size: 0.85rem;
+            color: #555;
+            margin-top: 12px;
+            line-height: 1.5;
+        }
+
+        .social-cta { text-align: center; padding: 40px 10%; background: white; border-top: 1px solid #eee; }
+        .social-cta p { font-size: 0.9rem; font-weight: 600; margin-bottom: 15px; }
+        .insta-link { font-size: 3.5rem; color: #E1306C; transition: 0.3s; display: inline-block; }
+        .insta-link:hover { transform: scale(1.1); }
+
+        .owners-section { padding: 80px 10%; text-align: center; background: white; }
+        .owners-section h2 { font-family: 'Playfair Display', serif; font-size: 2.5rem; margin-bottom: 40px; }
+        .owner-box { display: inline-block; margin: 20px 40px; }
+        .owner-box h4 { font-size: 1.4rem; margin-bottom: 5px; }
+        .owner-box p { color: var(--gold); font-weight: 600; text-transform: uppercase; font-size: 0.9rem; }
+
+        .form-section { padding: 80px 10%; background: var(--champagne); }
+        .form-container { max-width: 500px; margin: 0 auto; background: white; padding: 40px; border-radius: 25px; box-shadow: 0 15px 40px var(--shadow); }
+        .form-group { margin-bottom: 15px; text-align: left; }
+        .form-group label { display: block; font-size: 0.85rem; font-weight: 600; margin-bottom: 5px; color: var(--charcoal); }
+        
+        input, textarea { width: 100%; padding: 15px; border: 1px solid #eee; border-radius: 10px; font-family: inherit; }
+        input#selected-plan-name { background-color: #f9f9f9; border: 1px dashed var(--gold); color: var(--gold); font-weight: 700; }
+
+        .submit-btn { width: 100%; padding: 18px; background: var(--charcoal); color: white; border: none; border-radius: 10px; cursor: pointer; font-weight: 600; margin-top: 10px; }
+
+        footer { padding: 80px 10% 40px; text-align: center; background: var(--charcoal); color: white; }
+        .footer-logo { font-family: 'Playfair Display', serif; font-size: 2.5rem; display: block; margin-bottom: 5px; }
+        .footer-tagline { color: var(--gold); letter-spacing: 3px; text-transform: uppercase; font-size: 0.8rem; margin-bottom: 30px; display: block; }
+        .footer-info { opacity: 0.9; line-height: 2; font-size: 0.95rem; }
+        .footer-info span { color: var(--gold); font-weight: 600; }
+    </style>
+</head>
+<body>
+
+    <div class="discount-banner">45% Discount Applied to All Brand Packages</div>
+
+    <nav><a href="#" class="logo">Elara & Co.</a></nav>
+
+    <header class="hero">
+        <h1>Modernize Your Digital Presence</h1>
+        <div class="tagline">Elevating Brands, Defining Futures</div>
+        <p class="hero-sub">We transform companies with poor digital reputations into premium, market-leading brands.</p>
+    </header>
+
+    <section class="pricing-grid">
+        <div class="card">
+            <div class="discount-tag">45% OFF</div>
+            <h3>Starter Elevation</h3>
+            <span class="old">₹3,090</span>
+            <span class="price">₹1,699</span>
+            <button onclick="selectPlan('Starter Elevation')" class="btn">Enquire Now</button>
+            <div class="details-dropdown">
+                <div class="details-toggle" onclick="toggleDetails(this)">To know more about this <span>▼</span></div>
+                <div class="details-content">
+                    Regular Plan: 3 page website with a classy design and get the URL or link with it. Also we will help them to increase. Customers can post or share their website link to Instagram bio or any social media.
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="discount-tag">45% OFF</div>
+            <h3>Professional Growth</h3>
+            <span class="old">₹7,090</span>
+            <span class="price">₹3,899</span>
+            <button onclick="selectPlan('Professional Growth')" class="btn">Enquire Now</button>
+            <div class="details-dropdown">
+                <div class="details-toggle" onclick="toggleDetails(this)">To know more about this <span>▼</span></div>
+                <div class="details-content">
+                    It will be very professionalized. They will also get the URL and link of the website. The website looks professional and gentle, it will be a 5 page website.
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="discount-tag">45% OFF</div>
+            <h3>Business Authority</h3>
+            <span class="old">₹14,360</span>
+            <span class="price">₹7,899</span>
+            <button onclick="selectPlan('Business Authority')" class="btn">Enquire Now</button>
+            <div class="details-dropdown">
+                <div class="details-toggle" onclick="toggleDetails(this)">To know more about this <span>▼</span></div>
+                <div class="details-content">
+                    It is mostly for big business companies. It will give a Premium Professional stylish look with different fonts. It will be an 8 page website. The website will be published in Google for one year. Also you will get the URL of the website.
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="discount-tag">45% OFF</div>
+            <h3>Enterprise Elite</h3>
+            <span class="old">₹22,730</span>
+            <span class="price">₹12,499</span>
+            <button onclick="selectPlan('Enterprise Elite')" class="btn">Enquire Now</button>
+            <div class="details-dropdown">
+                <div class="details-toggle" onclick="toggleDetails(this)">To know more about this <span>▼</span></div>
+                <div class="details-content">
+                    It will be a 13 pages website. It looks very premium classy touch on every inch of its border and a gentle feel. The website will be published in Google for one year. Also they will get the URL.
+                </div>
+            </div>
+        </div>
+
+        <div class="card" style="border: 2px solid var(--gold);">
+            <div class="discount-tag">45% OFF</div>
+            <h3>Global Visionary</h3>
+            <span class="old">₹27,270</span>
+            <span class="price">₹14,999</span>
+            <button onclick="selectPlan('Global Visionary')" class="btn" style="background: var(--gold);">Enquire Now</button>
+            <div class="details-dropdown">
+                <div class="details-toggle" onclick="toggleDetails(this)">To know more about this <span>▼</span></div>
+                <div class="details-content">
+                    It is gonna be the most beautiful stylish elegant and premium website. It will give a live animation. It is mostly for the higher status business companies. It will be published on google for 2 years and also a URL.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="owners-section">
+        <h2>Meet the Owners</h2>
+        <div class="owner-box"><h4>Nivedh Arun</h4><p>Founder</p></div>
+        <div class="owner-box"><h4>Advaith Krishna G</h4><p>Chairman</p></div>
+        <div class="owner-box"><h4>Achyuth.A</h4><p>General Manager</p></div>
+    </section>
+
+    <section class="social-cta">
+        <p>If there is any problem using e-mail please DM to our Instagram account</p>
+        <a href="https://www.instagram.com/elara_andco" target="_blank" class="insta-link">
+            <i class="fab fa-instagram"></i>
+        </a>
+    </section>
+
+    <section class="form-section" id="contact">
+        <div class="form-container">
+            <h2 style="text-align: center; margin-bottom: 25px;">Brand Inquiry</h2>
+            <form action="https://formspree.io/f/xdapvwgl" method="POST">
+                <div class="form-group">
+                    <label>Selected Plan</label>
+                    <input type="text" id="selected-plan-name" name="Plan_Name" placeholder="Click 'Enquire Now' above" readonly>
+                </div>
+                <div class="form-group"><input type="text" name="Name" placeholder="Full Name" required></div>
+                <div class="form-group"><input type="email" name="Email" placeholder="Email Address" required></div>
+                <div class="form-group"><input type="tel" name="Contact" placeholder="Contact Number" required></div>
+                <div class="form-group"><input type="text" name="Business" placeholder="Business Name" required></div>
+                <div class="form-group">
+                    <textarea name="Message" placeholder="Tell us more about your goals" rows="4"></textarea>
+                </div>
+                <button type="submit" class="submit-btn">SUBMIT TO ELARA & CO.</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <span class="footer-logo">Elara & Co.</span>
+        <span class="footer-tagline">Elevating Brands, Defining Futures</span>
+        <div class="footer-info">
+            <p><span>Contact No:</span> +91 8921139560 | +91 7561021952</p>
+            <p><span>Email:</span> elaragroupofcompany@gmail.com</p>
+            <p style="margin-top: 30px; opacity: 0.5; font-size: 0.75rem;">© 2026 ELARA & CO. ALL RIGHTS RESERVED.</p>
+        </div>
+    </footer>
+
+    <script>
+        function toggleDetails(element) {
+            const content = element.nextElementSibling;
+            const arrow = element.querySelector('span');
+            if (content.style.display === "block") {
+                content.style.display = "none";
+                arrow.innerHTML = "▼";
+            } else {
+                content.style.display = "block";
+                arrow.innerHTML = "▲";
+            }
+        }
+
+        function selectPlan(planName) {
+            document.getElementById('selected-plan-name').value = planName;
+            document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>
+    
+  </body>
+  
+</html>
